@@ -104,7 +104,7 @@ GROQ_API_KEY=your-groq-api-key-here
 | POST | `/process` | Convert uploaded image to grayscale |
 | POST | `/deskew` | Correct perspective and straighten document |
 | POST | `/binarize` | Apply adaptive thresholding for clean black/white output |
-| POST | `/ocr` | Extract text and structured fields using EasyOCR + Gemini |
+| POST | `/ocr` | Extract text and structured fields using EasyOCR + Groq |
 | GET | `/files` | Get all uploaded file metadata |
 
 ### POST `/upload`
